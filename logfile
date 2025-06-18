@@ -1,0 +1,2 @@
+2024-12-21 16:07:32.343 PKT [9747] FATAL:  lock file "postmaster.pid" already exists
+2024-12-21 16:07:32.343 PKT [9747] HINT:  Is another postmaster (PID 9736) running in data directory "/opt/homebrew/var/postgresql@14"?
